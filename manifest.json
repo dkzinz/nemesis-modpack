@@ -1,9 +1,15 @@
 {
     "version": "1.0.0",
-    "changelog": "Primeira invocação: panteão de mitologias.",
+    "changelog": "",
     "minecraft_version": "1.20.1",
     "forge_version": "47.2.0",
     "mods": [
+        {
+            "name": "Mousetweaks Mc 2.25.1",
+            "file": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+            "url": "https://raw.githubusercontent.com/dkzinz/nemesis-modpack/main/mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+            "sha1": "d751153e722a4e014691c83f39f5b07c6ec5333c"
+        },
         {
             "name": "Showthelyrics 2.1.4",
             "file": "showthelyrics-2.1.4-1.20.1-forge.jar",
